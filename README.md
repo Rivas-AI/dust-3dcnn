@@ -1,6 +1,3 @@
-# Presentation: https://www.canva.com/design/DAGmnsdCFRM/9IrlRw0kthWn_r9gtQrxjQ/edit?utm_content=DAGmnsdCFRM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
-
-
 # 3D CNN Test Dataset Evaluation
 
 ![Test Status](https://img.shields.io/badge/Test-Completed-success)
